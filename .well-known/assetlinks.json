@@ -9,5 +9,16 @@
         "57:D9:C1:65:DD:AF:94:BE:3B:6F:1F:9A:BB:F1:23:41:BB:02:8E:6D:BD:38:57:80:9E:0A:32:B3:B6:EF:03:0B"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dusanoravsky.hrajmesi",
+      "sha256_cert_fingerprints": [
+        "EC:93:D6:AC:2E:E7:65:5F:0E:4F:9D:4C:C1:90:E1:51:7E:3E:83:D4:81:BD:CF:EC:5D:5A:AE:F8:86:B7:50:A3",
+        "F0:E6:E8:9D:62:67:5F:AC:D7:B2:FD:79:38:77:1E:6E:FB:EA:04:86:BD:35:0F:38:80:4F:18:39:7B:FC:D0:9C"
+      ]
+    }
   }
 ]
